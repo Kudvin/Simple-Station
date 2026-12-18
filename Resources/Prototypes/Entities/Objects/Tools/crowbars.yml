@@ -199,3 +199,17 @@
       - state: equipped-BELT
       - state: cover-equipped-BELT
         color: "#968000"
+
+# Swag Crowbar
+- type: entity
+  parent: BaseCrowbar
+  id: CrowbarSwag
+  name: Swag Crowbar
+  description: Infuses the user with the Swag of John Cena
+  components:
+  - type: Sprite
+    state: icon
+  - type: Item
+    storedSprite:
+      sprite: Objects/Tools/crowbar.rsi
+      state: storage
